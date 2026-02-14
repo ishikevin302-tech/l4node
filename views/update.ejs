@@ -1,0 +1,31 @@
+<!-- update.ejs -->  
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Update Customer</title>  
+    <link rel="stylesheet" type="text/css" href="/assets/style.css">
+</head>  
+<body>  
+    <h1>Update Customer</h1>  
+    <div class="card-body p-0"> 
+        <div class="form"> 
+            <form action="/update" method="post">
+                <div class="container bg-info" style="width: fit-content;">
+                    <div class="mb-3 mt-3 ">
+                      <input type="hidden" name="id" value="<%=data[0].id%>">
+                      <label for="email" class="form-label">names:</label>
+                      <input type="text" class="form-control" placeholder="Enter name" name="name" style="width: 400px;" value="<%=data[0].name%>">
+                    </div>
+                    <div class="mb-3">
+                      <label for="pwd" class="form-label">Password:</label>
+                      <input type="text" class="form-control" placeholder="Enter password" name="password" style="width: 400px;" value="<%=data[0].password%>">
+                    </div>
+                    <button type="submit" class="btn btn-primary" name="submit">update</button>
+                  </div>
+            </form>
+
+    <a href="/read" class="btn-primary">Back to Customers</a>  
+</body>  
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <title>Dashboard</title>  
+    <style>  
+        body {  
+            font-family: Arial, sans-serif;  
+            background-color: #f4f4f4;  
+            margin: 0;  
+            padding: 20px;  
+        }  
+        h1 {  
+            color: #333;  
+        }  
+        .container {  
+            max-width: 600px;  
+            margin: auto;  
+            background: white;  
+            padding: 20px;  
+            border-radius: 5px;  
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);  
+        }  
+        a {  
+            display: inline-block;  
+            margin-top: 20px;  
+            padding: 10px 15px;  
+            background-color: #007bff;  
+            color: white;  
+            text-decoration: none;  
+            border-radius: 5px;  
+        }  
+        a:hover {  
+            background-color: #0056b3;  
+        }  
+    </style>  
+</head>  
+<body>  
+    <div class="container">  
+        <h1>Welcome to our platform</h1>  
+        <p>Hello, <strong><%= user.name %></strong>! You are logged in.</p>  
+        <p>Your username: <strong><%= user.name%></strong></p>  
+        <a href="/logout">Logout</a>  
+    </div>  
+</body>  
+</html>

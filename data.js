@@ -1,0 +1,10 @@
+module.exports={
+    1:{
+     name:"kevin",
+     email:"mail@gmail.com"
+    },
+    2:{
+        name:"kevine",
+        email:"m@gmail.com"
+       }
+    }

@@ -1,0 +1,33 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+ 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Edit</title> 
+    <link rel="stylesheet" type="text/css" href="/assets/css/bootstrap.min.css"> 
+    <link rel="stylesheet" type="text/css" href="/assets/css/style.css"> 
+</head> 
+<body class="bg-info"> 
+    <h3 class="m-3"><a class="btn btn-success" href="/home">Home</a> 
+        <a class="btn btn-success" href="/add">New User</a> 
+        <a class="btn btn-success" href="/view">View Users</a> 
+        </h3> 
+    <div class="row"> 
+        <div class="col-lg-8 offset-lg-2"> 
+            <form method="POST"> 
+                        <div class="form-group"> 
+                            <% for (var i = 0; i < result.length; i++){ %>           
+                                  <p style="color: white; font-size: 25px;">Do you want to delete <%= result[i].name %>  with password:<%= result[i].password %>? </p> 
+                        </div> 
+                <% } %> 
+                <div class="m-t-20 text-center"> 
+                    <button type="submit" class="btn btn-danger submitbtn">Delete User</button> 
+                    <a class="btn btn-success submit-btn" href="/view">No 
+Back</a> 
+                </div> 
+            </form> 
+        </div> 
+    </div> 
+</body> 
+</html> 

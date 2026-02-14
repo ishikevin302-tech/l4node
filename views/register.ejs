@@ -1,0 +1,67 @@
+<!-- views/register.ejs -->  
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <title>Register</title>  
+    <style>
+             body{
+            display: flex;
+            justify-content: center;
+            align-content: center;
+        }
+        form{
+            
+            width: 400px;
+            text-align: center;
+            border-radius: 4px;
+            margin-top: 200px;
+            box-shadow: 0px 0px 4px 4px rgb(125, 125, 235) ;
+        }
+        label{
+            margin-left: 20px;
+            text-transform: capitalize;
+            font-weight: 500;
+        }
+        input{
+            border-top: none;
+            border-left: none;
+            border-right: none;
+            outline: none;
+            height: 30px;
+            width: 200px;
+            transition: 0.9s ease-in-out;
+        }
+        input:hover{
+            background: rgb(236, 236, 236);
+
+        }
+        button{
+            width: 200px;
+            height: 30px;
+            border: none;
+            background: rgb(125, 125, 235);
+            border-radius: 5px;
+            cursor: pointer;
+            color: aliceblue;
+            font-weight: 900;
+            transition: 0.9s ease-in-out;
+        }
+    </style>
+</head>  
+<body>  
+     
+    <form action="/register" method="POST">  
+        <h1>Register</h1> 
+        <label for="name">Name:</label>  <br>
+        <input type="text" name="name" required><br>
+        <label for="username">Username:</label>  <br>
+        <input type="text" name="username" required><br>
+        <label for="password">Password:</label>  <br>
+        <input type="password" name="password" required> <br> <br>
+        <button type="submit">Register</button> 
+        <p><a href="/login">Already have an account? Login here!</a></p>  
+    </form>  
+     
+</body>  
+</html>
